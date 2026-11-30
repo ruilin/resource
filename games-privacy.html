@@ -46,11 +46,13 @@
   <div class="lang muted">English · <a href="games-privacy-zh.html">简体中文</a></div>
 
   <h1>Privacy Policy</h1>
-  <div class="date">Last updated: November 26, 2026</div>
+  <div class="date">Last updated: November 30, 2026</div>
 
-  <p class="note">Short version: the games covered by this policy are <b>offline, single-player games</b>.
-  They have <b>no account, no ads, no analytics and no server</b>. They do not collect, transmit or share
-  any personal data. Your progress is saved only on your own device.</p>
+  <p class="note">Short version: the games covered by this policy are <b>single-player games that play offline</b>.
+  They have <b>no account and no ads</b>, and your progress is saved only on your own device.
+  <b>Messy Cat</b> has no analytics and never connects to the Internet. <b>Air Titans</b> sends
+  <b>anonymous usage statistics</b> (for example, how far players get) through Google Analytics for Firebase;
+  it does not collect your name, contacts, location or advertising ID.</p>
 
   <p>This privacy policy applies to the mobile games listed in the table below ("the games").
   It explains what data each game handles and how. Where a game behaves differently from the general
@@ -64,15 +66,37 @@
     </thead>
     <tbody>
       <tr id="messy-cat"><td><b>Messy Cat</b><br><span class="muted">Messy Cat: Tidy Sort Puzzle<br><code>com.ruilin.messycat</code></span></td><td>Android</td><td>None</td><td>None</td><td>None</td><td>None</td><td>None</td><td>None</td></tr>
-      <tr id="air-titans"><td><b>Air Titans</b><br><span class="muted">Air Titans: Airline Tycoon<br><code>com.ruilin.game.air</code></span></td><td>Android</td><td>None</td><td>None</td><td>None</td><td>None</td><td>None</td><td>None</td></tr>
+      <tr id="air-titans"><td><b>Air Titans</b><br><span class="muted">Air Titans: Airline Tycoon<br><code>com.ruilin.game.air</code></span></td><td>Android</td><td>No data that identifies you. Anonymous usage statistics, see <a href="#air-titans-stats">below</a></td><td>Only to send usage statistics; the game plays offline</td><td>None</td><td>Google Analytics for Firebase</td><td>None</td><td>Internet access and network state (granted automatically, no prompt)</td></tr>
     </tbody>
   </table>
   </div>
   <p class="muted" style="font-size:14px">New games are added to this table when they are published.</p>
 
   <h2>Data we collect</h2>
-  <p>None. The games do not collect your name, email address, phone number, contacts, location,
-  photos, advertising ID, device identifiers, or any other personal data. There is no sign-up and no login.</p>
+  <p>Unless the table above says otherwise, none. No game collects your name, email address, phone number,
+  contacts, precise location, photos or advertising ID. There is no sign-up and no login.</p>
+
+  <h2 id="air-titans-stats">Air Titans: anonymous usage statistics</h2>
+  <p>Air Titans uses Google Analytics for Firebase, a service of Google, to understand how the game is played
+  so that we can improve its difficulty and pacing. When the device is online, the game sends:</p>
+  <ul>
+    <li><b>game progress events</b>: starting a game (starting year, difficulty, headquarters city), opening or
+    closing a route, opening a hub, claiming a goal, a yearly summary (rank, number of routes and aircraft,
+    whether the company was profitable) and the result when a game ends;</li>
+    <li><b>setting changes</b>: language, sound and music on or off;</li>
+    <li><b>general usage information recorded by the analytics library</b>: first launch, sessions and time spent
+    in the game, app version, device model, operating-system version, language, and an approximate region
+    derived from the network address;</li>
+    <li>a random <b>app-instance identifier</b> created when the game is installed. It is not tied to your name
+    or any account, and it is reset if you clear the game's data or reinstall.</li>
+  </ul>
+  <p>The game does <b>not</b> send the company name you type, your advertising ID, your contacts, your precise
+  location or your saved game. Advertising-ID collection and ad personalization are switched off in the game,
+  and the statistics are not used for advertising.</p>
+  <p>Google processes this data on our behalf; see
+  <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and
+  <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.
+  We look at it only as aggregated statistics. If the device is offline, the game works normally and nothing is sent.</p>
 
   <h2>Data stored on your device</h2>
   <p>To let you continue where you left off, a game saves the following in its own private storage
@@ -81,7 +105,7 @@
     <li>your game progress (for example, the level you have reached, the items you hold, or the company you are running);</li>
     <li>your settings (for example, sound, vibration, language and the character you selected).</li>
   </ul>
-  <p>This data never leaves your device through the game. We cannot see it, and we have no copy of it.</p>
+  <p>Your saved game and settings stay on your device. We cannot see them, and we have no copy of them.</p>
 
   <h2>Internet access</h2>
   <p>Unless the table above says otherwise, a game does not request the Internet permission and cannot
@@ -89,8 +113,9 @@
 
   <h2>Third parties</h2>
   <p>Unless the table above says otherwise, the games contain no advertising SDKs, no analytics SDKs,
-  no social-network SDKs and no crash-reporting services. We do not sell, rent or share data with anyone,
-  because we do not have any data to share.</p>
+  no social-network SDKs and no crash-reporting services. We do not sell or rent data to anyone. For Air Titans,
+  the usage statistics described above are processed by Google as our analytics provider and are shared with
+  no one else.</p>
 
   <h2>Permissions</h2>
   <p>Unless the table above lists a permission for a game, that game requests no device permissions.</p>
@@ -101,14 +126,15 @@
   on Android). This is a system feature that you control. The game itself does not upload anything to us.</p>
 
   <h2>Deleting your data</h2>
-  <p>Because all data is on your device, you are in full control of it. To delete it, clear the game's
-  data in your phone's system settings, or uninstall the game. There is nothing for us to delete on our
-  side.</p>
+  <p>Your saved game and settings are on your device, and you are in full control of them. To delete them,
+  clear the game's data in your phone's system settings, or uninstall the game. For Air Titans, doing so also
+  resets the app-instance identifier, so later statistics are no longer linked to earlier ones. To ask us to
+  delete the usage statistics already sent from your device, write to the address below.</p>
 
   <h2>Children</h2>
   <p>The games are suitable for all ages and are not designed specifically for children. We do not
-  knowingly collect personal data from anyone, children included: the games have no account, show no
-  ads, and keep all data on the device.</p>
+  knowingly collect personal data from anyone, children included: the games have no account and show no
+  ads, and saved games stay on the device. Air Titans sends only the anonymous usage statistics described above.</p>
 
   <h2>Changes to this policy</h2>
   <p>If a game later adds a feature that changes how data is handled (for example, ads, analytics or
